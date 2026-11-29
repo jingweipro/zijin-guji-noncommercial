@@ -1,0 +1,77 @@
+{
+  "id": "cbeta-t51n2087",
+  "legacyIndex": null,
+  "title": "大唐西域記",
+  "aliases": [],
+  "author": "玄奘譯．辯機撰",
+  "dynasty": "唐",
+  "byline": "唐 · 玄奘譯．辯機撰",
+  "coverAuthor": "唐 · 玄奘譯．辯機撰",
+  "section": "佛",
+  "category": "史传部",
+  "genre": "佛 · 史传部",
+  "layout": "classic",
+  "description": "CBETA《大正新脩大藏經》 T51n2087",
+  "excerpt": "大唐西域記序",
+  "edition": "CBETA《大正新脩大藏經》 T51n2087",
+  "verifiedEdition": "CBETA《大正新脩大藏經》 T51n2087",
+  "workId": "work-cbeta-t51n2087",
+  "editionId": "edition-cbeta-t51n2087-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+    "sourceUrl": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T51/T51n2087.xml"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "CBETA《大正新脩大藏經》 T51n2087",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T51/T51n2087.xml"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T51/T51n2087.xml"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "sourceNoticeSha256": "96c40bd68f89eae801795612ac156d473184e0a7bdf32d6b6a64b4865b9906ab",
+  "chapterCount": 12,
+  "characters": 106201,
+  "contentSha256": "24178c74c0033a78c3006d5f2298602d8649833e640ee05d1f604ed765107c7d",
+  "exports": {
+    "contentSha256": "24178c74c0033a78c3006d5f2298602d8649833e640ee05d1f604ed765107c7d",
+    "licence": "CC BY-NC-SA 4.0",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "txtSha256": "42fed8ddbec1ae91cbab45afde264e785d262625d2e07351f175dfdcdcdb031b",
+    "epubSha256": "685e47a5cb75d5a65da72f16a2f9466e04c6bffa852981292daa39e4ea3e0c27"
+  },
+  "creditPage": "s/115.html",
+  "creditSha256": "268af33f11990829143eec2dfd9df72ef55186313065b1f1c102f8d7931a39f0"
+}

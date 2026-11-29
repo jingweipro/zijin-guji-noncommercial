@@ -1,0 +1,77 @@
+{
+  "id": "cbeta-t51n2076",
+  "legacyIndex": null,
+  "title": "景德傳燈錄",
+  "aliases": [],
+  "author": "道原纂",
+  "dynasty": "宋",
+  "byline": "宋 · 道原纂",
+  "coverAuthor": "宋 · 道原纂",
+  "section": "佛",
+  "category": "史传部",
+  "genre": "佛 · 史传部",
+  "layout": "classic",
+  "description": "CBETA《大正新脩大藏經》 T51n2076",
+  "excerpt": "景德傳燈錄序",
+  "edition": "CBETA《大正新脩大藏經》 T51n2076",
+  "verifiedEdition": "CBETA《大正新脩大藏經》 T51n2076",
+  "workId": "work-cbeta-t51n2076",
+  "editionId": "edition-cbeta-t51n2076-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。原年表按行展开，并以竖线标示各栏位置。",
+    "sourceUrl": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T51/T51n2076.xml"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "CBETA《大正新脩大藏經》 T51n2076",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T51/T51n2076.xml"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T51/T51n2076.xml"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "sourceNoticeSha256": "60f4e731e8b9f63e0df70762beb5a3c245f8f21c137e008f047087639b8b14f9",
+  "chapterCount": 30,
+  "characters": 370046,
+  "contentSha256": "14127310ad5045527bfc722e5d12efd0b9bdbaa33dad56fcfaaee15f53df9b44",
+  "exports": {
+    "contentSha256": "14127310ad5045527bfc722e5d12efd0b9bdbaa33dad56fcfaaee15f53df9b44",
+    "licence": "CC BY-NC-SA 4.0",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。原年表按行展开，并以竖线标示各栏位置。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "txtSha256": "4854144c38b6a9e48d56bae85722bc70777c3e4a250098019c88db4b65c85851",
+    "epubSha256": "a96e937ea7def686c8cbf03bbe5895a5a2f019c9b00b778776142090d1f6433b"
+  },
+  "creditPage": "s/92.html",
+  "creditSha256": "8c93fa33268d757a61dd6f170d4984fccb6070b9f90044160fb4d11d0efc8235"
+}

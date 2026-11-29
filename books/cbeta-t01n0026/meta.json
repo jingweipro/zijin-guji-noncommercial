@@ -1,0 +1,77 @@
+{
+  "id": "cbeta-t01n0026",
+  "legacyIndex": null,
+  "title": "中阿含經",
+  "aliases": [],
+  "author": "瞿曇僧伽提婆譯",
+  "dynasty": "東晉",
+  "byline": "東晉 · 瞿曇僧伽提婆譯",
+  "coverAuthor": "東晉 · 瞿曇僧伽提婆譯",
+  "section": "佛",
+  "category": "阿含部",
+  "genre": "佛 · 阿含部",
+  "layout": "classic",
+  "description": "CBETA《大正新脩大藏經》 T01n0026",
+  "excerpt": "中阿含經卷第一",
+  "edition": "CBETA《大正新脩大藏經》 T01n0026",
+  "verifiedEdition": "CBETA《大正新脩大藏經》 T01n0026",
+  "workId": "work-cbeta-t01n0026",
+  "editionId": "edition-cbeta-t01n0026-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+    "sourceUrl": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T01/T01n0026.xml"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "CBETA《大正新脩大藏經》 T01n0026",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T01/T01n0026.xml"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T01/T01n0026.xml"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "sourceNoticeSha256": "5e3bb31adf2fb06a4e74247bbc6e1ee6041550d149eb816d720dee66d044fa69",
+  "chapterCount": 60,
+  "characters": 528342,
+  "contentSha256": "3926856c3c43902da01a9fdb632900e9bd59cbb3b35549f297875a4d5b92989b",
+  "exports": {
+    "contentSha256": "3926856c3c43902da01a9fdb632900e9bd59cbb3b35549f297875a4d5b92989b",
+    "licence": "CC BY-NC-SA 4.0",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "txtSha256": "f28609c7dfc8bac20784dbe0e22553133cc9718f24849aa7bbc3feb5581ad5a2",
+    "epubSha256": "000ed4cf28662d72dfa5098f06daca05b3618e120181818e8cc9ee7aa3831dc6"
+  },
+  "creditPage": "s/94.html",
+  "creditSha256": "fc92d1481f4560f105f746bec26b5ebc473fa4cff8bce94528c15890b6dc794d"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "cbeta-t48n2010",
+  "legacyIndex": null,
+  "title": "信心銘",
+  "aliases": [],
+  "author": "僧璨作",
+  "dynasty": "隋",
+  "byline": "隋 · 僧璨作",
+  "coverAuthor": "隋 · 僧璨作",
+  "section": "佛",
+  "category": "诸宗部",
+  "genre": "佛 · 诸宗部",
+  "layout": "classic",
+  "description": "CBETA《大正新脩大藏經》 T48n2010",
+  "excerpt": "信心銘",
+  "edition": "CBETA《大正新脩大藏經》 T48n2010",
+  "verifiedEdition": "CBETA《大正新脩大藏經》 T48n2010",
+  "workId": "work-cbeta-t48n2010",
+  "editionId": "edition-cbeta-t48n2010-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。",
+    "sourceUrl": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T48/T48n2010.xml"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "CBETA《大正新脩大藏經》 T48n2010",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T48/T48n2010.xml"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T48/T48n2010.xml"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "sourceNoticeSha256": "939783944940a23b96c11cb4d9a1afa4c693e71863df34a2fb41e69575f6f78a",
+  "chapterCount": 1,
+  "characters": 598,
+  "contentSha256": "24eecdeb4d191b4fc8f5e808684d57fda650a4706bc96889461970e8b0dc22b1",
+  "exports": {
+    "contentSha256": "24eecdeb4d191b4fc8f5e808684d57fda650a4706bc96889461970e8b0dc22b1",
+    "licence": "CC BY-NC-SA 4.0",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "txtSha256": "5a8d5256f7de003f77cbe1d60887d0fc0ddffa6c8efa2588c04d007ca1965d87",
+    "epubSha256": "5c06eadb0657b713fa62d52151ae21664bc6d13263a1234afe94bc486ef74470"
+  },
+  "creditPage": "s/90.html",
+  "creditSha256": "f03acf580fff6e15fd27b0e6139dbb75f5c5fff96550ced831710cf14a85ae18"
+}

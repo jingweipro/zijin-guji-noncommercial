@@ -1,0 +1,77 @@
+{
+  "id": "cbeta-t12n0366",
+  "legacyIndex": null,
+  "title": "佛說阿彌陀經",
+  "aliases": [],
+  "author": "鳩摩羅什譯",
+  "dynasty": "姚秦",
+  "byline": "姚秦 · 鳩摩羅什譯",
+  "coverAuthor": "姚秦 · 鳩摩羅什譯",
+  "section": "佛",
+  "category": "宝积部",
+  "genre": "佛 · 宝积部",
+  "layout": "classic",
+  "description": "CBETA《大正新脩大藏經》 T12n0366",
+  "excerpt": "佛說阿彌陀經",
+  "edition": "CBETA《大正新脩大藏經》 T12n0366",
+  "verifiedEdition": "CBETA《大正新脩大藏經》 T12n0366",
+  "workId": "work-cbeta-t12n0366",
+  "editionId": "edition-cbeta-t12n0366-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。",
+    "sourceUrl": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T12/T12n0366.xml"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "CBETA《大正新脩大藏經》 T12n0366",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T12/T12n0366.xml"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T12/T12n0366.xml"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "sourceNoticeSha256": "1c4984c537468d52af3ae3d5ecf1a6ad7979282d289cb7447bed0e8bb0108b19",
+  "chapterCount": 1,
+  "characters": 2111,
+  "contentSha256": "fce37af26b8a96db312f59a6f93870b8a3237ee809c5e17c836bb2dad2c6d1aa",
+  "exports": {
+    "contentSha256": "fce37af26b8a96db312f59a6f93870b8a3237ee809c5e17c836bb2dad2c6d1aa",
+    "licence": "CC BY-NC-SA 4.0",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "txtSha256": "43d29cc1ac82f611336c994655b20fcf28dc61b6b639d94530bab2a5cf1eea80",
+    "epubSha256": "548ec6db9df804ab51a8043087268fda7d0ed826e892e398272f4acc32be13c1"
+  },
+  "creditPage": "s/86.html",
+  "creditSha256": "c010fca1bd03af289e3fceba0dfd661e1e3291b0c55790135db1bc207f484e84"
+}

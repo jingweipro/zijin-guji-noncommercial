@@ -1,0 +1,77 @@
+{
+  "id": "cbeta-t32n1662",
+  "legacyIndex": null,
+  "title": "菩提行經",
+  "aliases": [],
+  "author": "龍樹菩薩集頌　宋 天息災譯",
+  "dynasty": "宋",
+  "byline": "宋 · 龍樹菩薩集頌　宋 天息災譯",
+  "coverAuthor": "宋 · 龍樹菩薩集頌　宋 天息災譯",
+  "section": "佛",
+  "category": "论集部",
+  "genre": "佛 · 论集部",
+  "layout": "classic",
+  "description": "CBETA《大正新脩大藏經》 T32n1662",
+  "excerpt": "菩提行經卷第一",
+  "edition": "CBETA《大正新脩大藏經》 T32n1662",
+  "verifiedEdition": "CBETA《大正新脩大藏經》 T32n1662",
+  "workId": "work-cbeta-t32n1662",
+  "editionId": "edition-cbeta-t32n1662-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。",
+    "sourceUrl": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T32/T32n1662.xml"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "CBETA《大正新脩大藏經》 T32n1662",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T32/T32n1662.xml"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T32/T32n1662.xml"
+    },
+    {
+      "kind": "annotation",
+      "status": "not-applicable",
+      "detail": "未另附注文。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "sourceNoticeSha256": "3772ad9b1851d40d088c2233ac5b58e539eea7407dd740f3486f43881bd2297d",
+  "chapterCount": 4,
+  "characters": 16142,
+  "contentSha256": "f0d1e2a251fee36a4bf7659afd818140fb5b788e8c99cc1d816f7675cd9a418b",
+  "exports": {
+    "contentSha256": "f0d1e2a251fee36a4bf7659afd818140fb5b788e8c99cc1d816f7675cd9a418b",
+    "licence": "CC BY-NC-SA 4.0",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "txtSha256": "43277a887adb5221a6bcb5f3d9c0a1e49debc50b2babdd2c2257300d35613d6d",
+    "epubSha256": "372427735c74d03dd8a40feb425fcdf53fb4fafc85c6316a0cc138cb4a5eed8e"
+  },
+  "creditPage": "s/101.html",
+  "creditSha256": "4edf553eae1fe4bd496735acbdc08bb50c6498b48adca5b930c49cb358c83ad4"
+}

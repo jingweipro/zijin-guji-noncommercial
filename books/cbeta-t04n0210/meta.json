@@ -1,0 +1,77 @@
+{
+  "id": "cbeta-t04n0210",
+  "legacyIndex": null,
+  "title": "法句經",
+  "aliases": [],
+  "author": "法救撰　吳 維祇難等譯",
+  "dynasty": "吳",
+  "byline": "吳 · 法救撰　吳 維祇難等譯",
+  "coverAuthor": "吳 · 法救撰　吳 維祇難等譯",
+  "section": "佛",
+  "category": "本缘部",
+  "genre": "佛 · 本缘部",
+  "layout": "classic",
+  "description": "CBETA《大正新脩大藏經》 T04n0210",
+  "excerpt": "法句經卷上",
+  "edition": "CBETA《大正新脩大藏經》 T04n0210",
+  "verifiedEdition": "CBETA《大正新脩大藏經》 T04n0210",
+  "workId": "work-cbeta-t04n0210",
+  "editionId": "edition-cbeta-t04n0210-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。",
+    "sourceUrl": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T04/T04n0210.xml"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "CBETA《大正新脩大藏經》 T04n0210",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T04/T04n0210.xml"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T04/T04n0210.xml"
+    },
+    {
+      "kind": "annotation",
+      "status": "not-applicable",
+      "detail": "未另附注文。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "sourceNoticeSha256": "ab87968887a27e6a66de6d0ca11a963437a18b08b0dab705b00f32da613de085",
+  "chapterCount": 2,
+  "characters": 15418,
+  "contentSha256": "726910ce9124b8fceaa2ec191ad405112fa47d4155cf80bc035feaa958616039",
+  "exports": {
+    "contentSha256": "726910ce9124b8fceaa2ec191ad405112fa47d4155cf80bc035feaa958616039",
+    "licence": "CC BY-NC-SA 4.0",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "txtSha256": "9598b68ead525f6d4621efe962649bdaeaa341dac432a172a084a339f2bc1a63",
+    "epubSha256": "248bbbccc198c8ea6053c6e703c3a49e84d9fc2828fea3f198f7c3ffa3628f20"
+  },
+  "creditPage": "s/96.html",
+  "creditSha256": "ea4e153d1190fd89d7ec43e53d392e5869d8335f01d8f581628f27e1ca522cea"
+}

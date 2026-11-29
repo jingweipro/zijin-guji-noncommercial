@@ -1,0 +1,77 @@
+{
+  "id": "cbeta-t48n2003",
+  "legacyIndex": null,
+  "title": "佛果圜悟禪師碧巖錄",
+  "aliases": [],
+  "author": "重顯頌古．克勤評唱",
+  "dynasty": "宋",
+  "byline": "宋 · 重顯頌古．克勤評唱",
+  "coverAuthor": "宋 · 重顯頌古．克勤評唱",
+  "section": "佛",
+  "category": "诸宗部",
+  "genre": "佛 · 诸宗部",
+  "layout": "classic",
+  "description": "CBETA《大正新脩大藏經》 T48n2003",
+  "excerpt": "碧巖錄序",
+  "edition": "CBETA《大正新脩大藏經》 T48n2003",
+  "verifiedEdition": "CBETA《大正新脩大藏經》 T48n2003",
+  "workId": "work-cbeta-t48n2003",
+  "editionId": "edition-cbeta-t48n2003-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+    "sourceUrl": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T48/T48n2003.xml"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "CBETA《大正新脩大藏經》 T48n2003",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T48/T48n2003.xml"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T48/T48n2003.xml"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "sourceNoticeSha256": "676d5e7c77dcc7a1a96d7cfa5dfd4dfbd2e30e50f0a5a66adfb7dfd456624486",
+  "chapterCount": 10,
+  "characters": 131185,
+  "contentSha256": "22faa606981282522e9e192c8081acbeaa11c86878e1947cbdcfb18d70f93d93",
+  "exports": {
+    "contentSha256": "22faa606981282522e9e192c8081acbeaa11c86878e1947cbdcfb18d70f93d93",
+    "licence": "CC BY-NC-SA 4.0",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "txtSha256": "fba4d0777ff99076fb855df1c8a377a8a4ae004f581aed662650e1e0275ccd3b",
+    "epubSha256": "04930db09e8bb39ff83830518da0ec69a948f5353d35076fe3964f1119342391"
+  },
+  "creditPage": "s/109.html",
+  "creditSha256": "a370b0e0bbaef5fdf11942cd93a9c8dd08202329f76e464b5089d121d5c4d9fb"
+}

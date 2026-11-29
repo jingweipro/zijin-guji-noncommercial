@@ -1,0 +1,77 @@
+{
+  "id": "cbeta-t45n1852",
+  "legacyIndex": null,
+  "title": "三論玄義",
+  "aliases": [],
+  "author": "吉藏撰",
+  "dynasty": "隋",
+  "byline": "隋 · 吉藏撰",
+  "coverAuthor": "隋 · 吉藏撰",
+  "section": "佛",
+  "category": "诸宗部",
+  "genre": "佛 · 诸宗部",
+  "layout": "classic",
+  "description": "CBETA《大正新脩大藏經》 T45n1852",
+  "excerpt": "三論玄義",
+  "edition": "CBETA《大正新脩大藏經》 T45n1852",
+  "verifiedEdition": "CBETA《大正新脩大藏經》 T45n1852",
+  "workId": "work-cbeta-t45n1852",
+  "editionId": "edition-cbeta-t45n1852-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。",
+    "sourceUrl": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T45/T45n1852.xml"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "CBETA《大正新脩大藏經》 T45n1852",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T45/T45n1852.xml"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T45/T45n1852.xml"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "sourceNoticeSha256": "e372e66d04cb1466ca81343937f49057598c97df1fd2739108e3f36d6c41028d",
+  "chapterCount": 1,
+  "characters": 19420,
+  "contentSha256": "069f062dd9a3c10026ac31a92fe6dd01daa86665dc8047638a64f27366a90de5",
+  "exports": {
+    "contentSha256": "069f062dd9a3c10026ac31a92fe6dd01daa86665dc8047638a64f27366a90de5",
+    "licence": "CC BY-NC-SA 4.0",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "txtSha256": "3dd313ec729d77020ea75eae5f8aeb15bf4740f9852196a3c7042f09e3f2a2d3",
+    "epubSha256": "a20ad7a2e97450f3b407363154eca7d8d02724dfa141a0edb3024e61876157be"
+  },
+  "creditPage": "s/104.html",
+  "creditSha256": "bd61cfc0b946a5d5b96136e52bcff43f4c218e0ca6dd95979a1ef004692294ca"
+}
