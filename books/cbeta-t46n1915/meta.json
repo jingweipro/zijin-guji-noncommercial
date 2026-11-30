@@ -1,0 +1,77 @@
+{
+  "id": "cbeta-t46n1915",
+  "legacyIndex": null,
+  "title": "修習止觀坐禪法要",
+  "aliases": [],
+  "author": "智顗述",
+  "dynasty": "隋",
+  "byline": "隋 · 智顗述",
+  "coverAuthor": "隋 · 智顗述",
+  "section": "佛",
+  "category": "诸宗部",
+  "genre": "佛 · 诸宗部",
+  "layout": "classic",
+  "description": "CBETA《大正新脩大藏經》 T46n1915",
+  "excerpt": "天台止觀有四本：一曰《圓頓止觀》，大師於荊州玉泉寺說，章安記為十卷；二曰漸次止觀，在瓦官寺說，弟子法慎記，本三十卷，章安治定為十卷，今《禪波羅蜜",
+  "edition": "CBETA《大正新脩大藏經》 T46n1915",
+  "verifiedEdition": "CBETA《大正新脩大藏經》 T46n1915",
+  "workId": "work-cbeta-t46n1915",
+  "editionId": "edition-cbeta-t46n1915-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。",
+    "sourceUrl": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T46/T46n1915.xml"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "CBETA《大正新脩大藏經》 T46n1915",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T46/T46n1915.xml"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T46/T46n1915.xml"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "sourceNoticeSha256": "8bf37fc133753295229dbd7776ccf8f22c9e0984536ce91e8c1c1025957d95fb",
+  "chapterCount": 1,
+  "characters": 18186,
+  "contentSha256": "ff99ff0ab9ab45c7c266e3c8ce02ec48937efab5cfdca5d4706296dd5e9efebb",
+  "exports": {
+    "contentSha256": "ff99ff0ab9ab45c7c266e3c8ce02ec48937efab5cfdca5d4706296dd5e9efebb",
+    "licence": "CC BY-NC-SA 4.0",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "txtSha256": "e10b6d6de789db2a8e9eed25e72e14c2a9cbc67ec96b803c75f8d646d9c93b43",
+    "epubSha256": "24dc882e7004e769e5754a01c0a143f1c5c05f866cc437ef11e7c11d8a545a0f"
+  },
+  "creditPage": "s/107.html",
+  "creditSha256": "7da0105c799237eb9b5a96552a1a9cee18a3c4fb2bc1fef7b3dcaf18669acf6e"
+}

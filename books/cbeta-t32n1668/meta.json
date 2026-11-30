@@ -1,0 +1,77 @@
+{
+  "id": "cbeta-t32n1668",
+  "legacyIndex": null,
+  "title": "釋摩訶衍論",
+  "aliases": [],
+  "author": "龍樹菩薩造　姚秦 筏提摩多譯",
+  "dynasty": "姚秦",
+  "byline": "姚秦 · 龍樹菩薩造　姚秦 筏提摩多譯",
+  "coverAuthor": "姚秦 · 龍樹菩薩造　姚秦 筏提摩多譯",
+  "section": "佛",
+  "category": "论集部",
+  "genre": "佛 · 论集部",
+  "layout": "classic",
+  "description": "CBETA《大正新脩大藏經》 T32n1668",
+  "excerpt": "釋摩訶衍論序",
+  "edition": "CBETA《大正新脩大藏經》 T32n1668",
+  "verifiedEdition": "CBETA《大正新脩大藏經》 T32n1668",
+  "workId": "work-cbeta-t32n1668",
+  "editionId": "edition-cbeta-t32n1668-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+    "sourceUrl": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T32/T32n1668.xml"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "CBETA《大正新脩大藏經》 T32n1668",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T32/T32n1668.xml"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T32/T32n1668.xml"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "sourceNoticeSha256": "2b59d3b0680e34e2d0f22e3308ec5db77e89a206a7d85b86b4ae89686da14157",
+  "chapterCount": 10,
+  "characters": 102564,
+  "contentSha256": "1d7e2f146ae8fbb838003cee031a82d601003a4dcf1f83cd77ac374d775cf157",
+  "exports": {
+    "contentSha256": "1d7e2f146ae8fbb838003cee031a82d601003a4dcf1f83cd77ac374d775cf157",
+    "licence": "CC BY-NC-SA 4.0",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "txtSha256": "6fa28c6756e2b1ac4b1c092c00702532994cf0036f06196d8f34afb15bd1faba",
+    "epubSha256": "2295b5e0259892117d1060197140be50cdcb25442c4ae12cacbfb0124b8ac9e4"
+  },
+  "creditPage": "s/102.html",
+  "creditSha256": "9fc3a0f0cfffb4290a67e92aec3ea86bee141ec77518a3786baf4529c3d919f1"
+}

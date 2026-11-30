@@ -1,0 +1,77 @@
+{
+  "id": "cbeta-t50n2059",
+  "legacyIndex": null,
+  "title": "高僧傳",
+  "aliases": [],
+  "author": "慧皎撰",
+  "dynasty": "梁",
+  "byline": "梁 · 慧皎撰",
+  "coverAuthor": "梁 · 慧皎撰",
+  "section": "佛",
+  "category": "史传部",
+  "genre": "佛 · 史传部",
+  "layout": "classic",
+  "description": "CBETA《大正新脩大藏經》 T50n2059",
+  "excerpt": "高僧傳卷第一",
+  "edition": "CBETA《大正新脩大藏經》 T50n2059",
+  "verifiedEdition": "CBETA《大正新脩大藏經》 T50n2059",
+  "workId": "work-cbeta-t50n2059",
+  "editionId": "edition-cbeta-t50n2059-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+    "sourceUrl": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T50/T50n2059.xml"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "CBETA《大正新脩大藏經》 T50n2059",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T50/T50n2059.xml"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T50/T50n2059.xml"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "sourceNoticeSha256": "d5447ed8d60d35abebfc0dd667a8c723bfe17c557de4480df19d6692c41e0dcb",
+  "chapterCount": 14,
+  "characters": 132535,
+  "contentSha256": "48a31d9e4a248e38742618a8eb2548abf9ccd5e4c012c32e3f4c4853fc9bfb44",
+  "exports": {
+    "contentSha256": "48a31d9e4a248e38742618a8eb2548abf9ccd5e4c012c32e3f4c4853fc9bfb44",
+    "licence": "CC BY-NC-SA 4.0",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "txtSha256": "ba500a77de73b5000c63582d3e8e911b837c4075f78fc63cc48d852dda5c6d8b",
+    "epubSha256": "b3974f4cbdb8ab2118d99b0603b266d723285385f6e803a1c5dfe8195d56dc26"
+  },
+  "creditPage": "s/113.html",
+  "creditSha256": "8aa34365c91ff01f65b182e48d268ec3b925f2eb17e1859824decd65ce42e692"
+}

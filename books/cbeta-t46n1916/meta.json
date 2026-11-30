@@ -1,0 +1,77 @@
+{
+  "id": "cbeta-t46n1916",
+  "legacyIndex": null,
+  "title": "釋禪波羅蜜次第法門",
+  "aliases": [],
+  "author": "智顗說",
+  "dynasty": "隋",
+  "byline": "隋 · 智顗說",
+  "coverAuthor": "隋 · 智顗說",
+  "section": "佛",
+  "category": "诸宗部",
+  "genre": "佛 · 诸宗部",
+  "layout": "classic",
+  "description": "CBETA《大正新脩大藏經》 T46n1916",
+  "excerpt": "禪波羅蜜序",
+  "edition": "CBETA《大正新脩大藏經》 T46n1916",
+  "verifiedEdition": "CBETA《大正新脩大藏經》 T46n1916",
+  "workId": "work-cbeta-t46n1916",
+  "editionId": "edition-cbeta-t46n1916-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+    "sourceUrl": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T46/T46n1916.xml"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "CBETA《大正新脩大藏經》 T46n1916",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T46/T46n1916.xml"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T46/T46n1916.xml"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "sourceNoticeSha256": "b57ae655fdbbcf8eb9df2cc5d97c060c25ec6417970a69c04b0197a5a69e06d9",
+  "chapterCount": 10,
+  "characters": 105483,
+  "contentSha256": "9b856b369b0da524648ccef933ccac2037d45fd69c41b9bd47bd78d0a7be48df",
+  "exports": {
+    "contentSha256": "9b856b369b0da524648ccef933ccac2037d45fd69c41b9bd47bd78d0a7be48df",
+    "licence": "CC BY-NC-SA 4.0",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "txtSha256": "415586763c9a08335298ad46b3f6ac996872724005d778098a0a01255b8b1335",
+    "epubSha256": "e1f5d2357e058aad9a4e1ef13d6795d7d747dd4d937b648c5545f52db4cae26f"
+  },
+  "creditPage": "s/108.html",
+  "creditSha256": "0de28de89dc1472c667193a2f32557c7a5586f4b7c767d24767d954ed008673c"
+}

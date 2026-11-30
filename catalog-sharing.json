@@ -1,6 +1,6 @@
 {
   "status": "PUBLIC_RELEASE",
-  "sourceCommit": "87c4ffbdd3ed9d91774eea34d1bcdcf0cd3db9aa",
+  "sourceCommit": "474c154683b8c814544a533dbe7676d30cc28b12",
   "books": [
     {
       "id": "cbeta-t13n0412",
@@ -1424,6 +1424,2256 @@
           "path": "s/50.html",
           "sha256": "1aa627a0996dd3f06faf7d25a5a155da74c36fcf14ba347175c4e1ed7b06a0f8",
           "bytes": 9475
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t12n0366",
+      "title": "佛說阿彌陀經",
+      "edition": "CBETA《大正新脩大藏經》 T12n0366",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T12n0366",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T12/T12n0366.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T12/T12n0366.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t12n0366/content.json",
+          "sha256": "fce37af26b8a96db312f59a6f93870b8a3237ee809c5e17c836bb2dad2c6d1aa",
+          "bytes": 8998
+        },
+        {
+          "path": "books/cbeta-t12n0366/edition.epub",
+          "sha256": "548ec6db9df804ab51a8043087268fda7d0ed826e892e398272f4acc32be13c1",
+          "bytes": 9588
+        },
+        {
+          "path": "books/cbeta-t12n0366/edition.txt",
+          "sha256": "43d29cc1ac82f611336c994655b20fcf28dc61b6b639d94530bab2a5cf1eea80",
+          "bytes": 16991
+        },
+        {
+          "path": "books/cbeta-t12n0366/meta.json",
+          "sha256": "35105f7b5b0b840f98b4fbbd5ba346e5a7e469fee3697917909aee6975c769c3",
+          "bytes": 3217
+        },
+        {
+          "path": "notices/1c4984c537468d52af3ae3d5ecf1a6ad7979282d289cb7447bed0e8bb0108b19.txt",
+          "sha256": "1c4984c537468d52af3ae3d5ecf1a6ad7979282d289cb7447bed0e8bb0108b19",
+          "bytes": 4954
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "s/86.html",
+          "sha256": "c010fca1bd03af289e3fceba0dfd661e1e3291b0c55790135db1bc207f484e84",
+          "bytes": 11321
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t14n0450",
+      "title": "藥師琉璃光如來本願功德經",
+      "edition": "CBETA《大正新脩大藏經》 T14n0450",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T14n0450",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T14/T14n0450.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T14/T14n0450.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t14n0450/content.json",
+          "sha256": "a1c436d27d097d2afcf52aabcc45029047c543e175c82c7d547e0961fc0e151b",
+          "bytes": 20266
+        },
+        {
+          "path": "books/cbeta-t14n0450/edition.epub",
+          "sha256": "a7eb71d1ead794a5004733978f7e2555c0bc6213d815e280311a4b5f63cbc049",
+          "bytes": 14480
+        },
+        {
+          "path": "books/cbeta-t14n0450/edition.txt",
+          "sha256": "d2cc84b54dd80cffa949ad9a5250299135d81d0a2a0b569c6a2e250c9aa10881",
+          "bytes": 27366
+        },
+        {
+          "path": "books/cbeta-t14n0450/meta.json",
+          "sha256": "341b5d0534ef1d297c7b78fef268073e665f385dcd0ac16102d5da53b8a290df",
+          "bytes": 3226
+        },
+        {
+          "path": "notices/3603a420c0d07f7b870f4b106d7249c39f6a2a13cfa69a64651b95a7cf652333.txt",
+          "sha256": "3603a420c0d07f7b870f4b106d7249c39f6a2a13cfa69a64651b95a7cf652333",
+          "bytes": 4717
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "s/87.html",
+          "sha256": "2a50145ef69b9dca56402a23626673174a3f3ee65eb135909dab703b89156967",
+          "bytes": 10969
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t10n0279",
+      "title": "大方廣佛華嚴經",
+      "edition": "CBETA《大正新脩大藏經》 T10n0279",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T10n0279",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T10/T10n0279.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T10/T10n0279.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t10n0279/content.json",
+          "sha256": "c45a12ba441edf2a3abc2492eb35e61f2b8a36928513b5b6b476edf66fc73f5f",
+          "bytes": 2642142
+        },
+        {
+          "path": "books/cbeta-t10n0279/edition.epub",
+          "sha256": "64b0c5e7a7cc5ac4d37b0865dcecb13d7e4da3b357052ea47a748bf79b74ee8e",
+          "bytes": 798922
+        },
+        {
+          "path": "books/cbeta-t10n0279/edition.txt",
+          "sha256": "98cd035a81cf8f80bcf878899edd0ad1687dfee3507296eeea81b8adf192a2ed",
+          "bytes": 2142653
+        },
+        {
+          "path": "books/cbeta-t10n0279/meta.json",
+          "sha256": "f1ed25691a3b605fc9a1f8720301bd192c6ed562a9e9fcc42e41b62056a6b7ad",
+          "bytes": 3426
+        },
+        {
+          "path": "notices/679b3a783014a6c177de5893d9230c967a5087ea68374c37bd43e9366c8c2992.txt",
+          "sha256": "679b3a783014a6c177de5893d9230c967a5087ea68374c37bd43e9366c8c2992",
+          "bytes": 14559
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "s/88.html",
+          "sha256": "279671d613f5a69c9dd6c4bdbfc6416662b457e2aa165f63365e42b082e91944",
+          "bytes": 24592
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t48n2005",
+      "title": "無門關",
+      "edition": "CBETA《大正新脩大藏經》 T48n2005",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T48n2005",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T48/T48n2005.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T48/T48n2005.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t48n2005/content.json",
+          "sha256": "498bb076e4799c4ed9e8c8a170a67ac778c4ee47dd957b00ba5d8ca56817c0b7",
+          "bytes": 42908
+        },
+        {
+          "path": "books/cbeta-t48n2005/edition.epub",
+          "sha256": "eb651525a1ce1c4bb26d6b885f2c5e350e88fc55d53a2be7c0d8514ce7dcf88e",
+          "bytes": 20589
+        },
+        {
+          "path": "books/cbeta-t48n2005/edition.txt",
+          "sha256": "b25a410a0e207a4c19a77b83b90731792a23872fb5d59f1176954a620c08dd8e",
+          "bytes": 38085
+        },
+        {
+          "path": "books/cbeta-t48n2005/meta.json",
+          "sha256": "09825ba714dbcb6e0aac1d055b4a2b40cc25020df34f45959221363950aaec8e",
+          "bytes": 3178
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "notices/d7f6fd98657af0f2c28895bd7815c81b48905d1af9bdb2dfa6f4d141ee5f3f53.txt",
+          "sha256": "d7f6fd98657af0f2c28895bd7815c81b48905d1af9bdb2dfa6f4d141ee5f3f53",
+          "bytes": 5355
+        },
+        {
+          "path": "s/89.html",
+          "sha256": "6ae62c55e9875b8b9d3edcfa57885634505998589d394d38a5182f7c5db551c2",
+          "bytes": 11911
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t48n2010",
+      "title": "信心銘",
+      "edition": "CBETA《大正新脩大藏經》 T48n2010",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T48n2010",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T48/T48n2010.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T48/T48n2010.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t48n2010/content.json",
+          "sha256": "24eecdeb4d191b4fc8f5e808684d57fda650a4706bc96889461970e8b0dc22b1",
+          "bytes": 4461
+        },
+        {
+          "path": "books/cbeta-t48n2010/edition.epub",
+          "sha256": "5c06eadb0657b713fa62d52151ae21664bc6d13263a1234afe94bc486ef74470",
+          "bytes": 7413
+        },
+        {
+          "path": "books/cbeta-t48n2010/edition.txt",
+          "sha256": "5a8d5256f7de003f77cbe1d60887d0fc0ddffa6c8efa2588c04d007ca1965d87",
+          "bytes": 9497
+        },
+        {
+          "path": "books/cbeta-t48n2010/meta.json",
+          "sha256": "cf1383cb652fd2d37084c04d38da00d3c87414591cf983fd0a11b2264da36990",
+          "bytes": 3171
+        },
+        {
+          "path": "notices/939783944940a23b96c11cb4d9a1afa4c693e71863df34a2fb41e69575f6f78a.txt",
+          "sha256": "939783944940a23b96c11cb4d9a1afa4c693e71863df34a2fb41e69575f6f78a",
+          "bytes": 2926
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "s/90.html",
+          "sha256": "f03acf580fff6e15fd27b0e6139dbb75f5c5fff96550ced831710cf14a85ae18",
+          "bytes": 8562
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t48n2014",
+      "title": "永嘉證道歌",
+      "edition": "CBETA《大正新脩大藏經》 T48n2014",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T48n2014",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T48/T48n2014.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T48/T48n2014.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t48n2014/content.json",
+          "sha256": "87a5a17c49d33cd0c0bbc1cbcdf2166fc247a5366c57f1415bfcb45428d9adf9",
+          "bytes": 12933
+        },
+        {
+          "path": "books/cbeta-t48n2014/edition.epub",
+          "sha256": "81058db9fa81976aabcb9ee2e065d49b0416dac5eda03401a5245080bf095be6",
+          "bytes": 10768
+        },
+        {
+          "path": "books/cbeta-t48n2014/edition.txt",
+          "sha256": "05fca2be54ec710cd83cf5f7f3719d086eb32febe876e439792ee7d1c543bd10",
+          "bytes": 15673
+        },
+        {
+          "path": "books/cbeta-t48n2014/meta.json",
+          "sha256": "6304b2c86327dd9d97d1998cdcf5f0e84c7ea01bd07f442a51500b0a27267229",
+          "bytes": 3184
+        },
+        {
+          "path": "notices/786a464734453513543203fa54be5f58c271bdf271293608d9f714b28e91f7dd.txt",
+          "sha256": "786a464734453513543203fa54be5f58c271bdf271293608d9f714b28e91f7dd",
+          "bytes": 3125
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "s/91.html",
+          "sha256": "1aa1005c392469ba1636e8cba0461adffea950d00af7f3516d8bf440cb58163f",
+          "bytes": 8865
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t51n2076",
+      "title": "景德傳燈錄",
+      "edition": "CBETA《大正新脩大藏經》 T51n2076",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。原年表按行展开，并以竖线标示各栏位置。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T51n2076",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T51/T51n2076.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T51/T51n2076.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t51n2076/content.json",
+          "sha256": "14127310ad5045527bfc722e5d12efd0b9bdbaa33dad56fcfaaee15f53df9b44",
+          "bytes": 1576269
+        },
+        {
+          "path": "books/cbeta-t51n2076/edition.epub",
+          "sha256": "a96e937ea7def686c8cbf03bbe5895a5a2f019c9b00b778776142090d1f6433b",
+          "bytes": 609188
+        },
+        {
+          "path": "books/cbeta-t51n2076/edition.txt",
+          "sha256": "4854144c38b6a9e48d56bae85722bc70777c3e4a250098019c88db4b65c85851",
+          "bytes": 1345954
+        },
+        {
+          "path": "books/cbeta-t51n2076/meta.json",
+          "sha256": "431816cb347b983c609c4eec9873346fc1e5e105a8b1e3e4ab6edbe1bacc3bbb",
+          "bytes": 3498
+        },
+        {
+          "path": "notices/60f4e731e8b9f63e0df70762beb5a3c245f8f21c137e008f047087639b8b14f9.txt",
+          "sha256": "60f4e731e8b9f63e0df70762beb5a3c245f8f21c137e008f047087639b8b14f9",
+          "bytes": 40560
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "s/92.html",
+          "sha256": "8c93fa33268d757a61dd6f170d4984fccb6070b9f90044160fb4d11d0efc8235",
+          "bytes": 60136
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t01n0001",
+      "title": "長阿含經",
+      "edition": "CBETA《大正新脩大藏經》 T01n0001",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T01n0001",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T01/T01n0001.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T01/T01n0001.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t01n0001/content.json",
+          "sha256": "cfcc99965de5413553f3e4dc69cc99350b18e1a7665351a16c026d6257a0ebec",
+          "bytes": 877937
+        },
+        {
+          "path": "books/cbeta-t01n0001/edition.epub",
+          "sha256": "fc3fff0c0beac16f527bacb45e14ab50b43d702c53d090a2dd59db88c9e4f053",
+          "bytes": 256343
+        },
+        {
+          "path": "books/cbeta-t01n0001/edition.txt",
+          "sha256": "641071e00cb31d1680c776f403b6afde197c0a6d81ab0a9fa506ac3e1d877641",
+          "bytes": 780774
+        },
+        {
+          "path": "books/cbeta-t01n0001/meta.json",
+          "sha256": "9f601f865e98cd368bfc22d9676a84bd42e1be658e1549406faf652a52ea449e",
+          "bytes": 3441
+        },
+        {
+          "path": "notices/65889d8c3a3c1b8d30a99425aee97c81ed1f9b039e08ae9eec9e3f23bf18f872.txt",
+          "sha256": "65889d8c3a3c1b8d30a99425aee97c81ed1f9b039e08ae9eec9e3f23bf18f872",
+          "bytes": 30650
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "s/93.html",
+          "sha256": "3cb23846432519782d61cd0f9cec3bb7b8ca5277bfe5f67d4126099c614f5bf7",
+          "bytes": 46566
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t01n0026",
+      "title": "中阿含經",
+      "edition": "CBETA《大正新脩大藏經》 T01n0026",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T01n0026",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T01/T01n0026.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T01/T01n0026.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t01n0026/content.json",
+          "sha256": "3926856c3c43902da01a9fdb632900e9bd59cbb3b35549f297875a4d5b92989b",
+          "bytes": 2304902
+        },
+        {
+          "path": "books/cbeta-t01n0026/edition.epub",
+          "sha256": "000ed4cf28662d72dfa5098f06daca05b3618e120181818e8cc9ee7aa3831dc6",
+          "bytes": 486249
+        },
+        {
+          "path": "books/cbeta-t01n0026/edition.txt",
+          "sha256": "f28609c7dfc8bac20784dbe0e22553133cc9718f24849aa7bbc3feb5581ad5a2",
+          "bytes": 2022118
+        },
+        {
+          "path": "books/cbeta-t01n0026/meta.json",
+          "sha256": "36a8995bdf9c622a1461474240872514dfc1906996fda329b692e90a0b54f509",
+          "bytes": 3429
+        },
+        {
+          "path": "notices/5e3bb31adf2fb06a4e74247bbc6e1ee6041550d149eb816d720dee66d044fa69.txt",
+          "sha256": "5e3bb31adf2fb06a4e74247bbc6e1ee6041550d149eb816d720dee66d044fa69",
+          "bytes": 46901
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "s/94.html",
+          "sha256": "fc92d1481f4560f105f746bec26b5ebc473fa4cff8bce94528c15890b6dc794d",
+          "bytes": 68801
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t02n0125",
+      "title": "增壹阿含經",
+      "edition": "CBETA《大正新脩大藏經》 T02n0125",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T02n0125",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T02/T02n0125.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T02/T02n0125.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t02n0125/content.json",
+          "sha256": "de314113b2715b68035b93565e0f0bdc88e39a48a6e8966991cea5b20fc9e58b",
+          "bytes": 1756542
+        },
+        {
+          "path": "books/cbeta-t02n0125/edition.epub",
+          "sha256": "37ad0345b33797b6a6483eec7082c23150be98178a50f92965e8a910a0c115de",
+          "bytes": 518114
+        },
+        {
+          "path": "books/cbeta-t02n0125/edition.txt",
+          "sha256": "afba25a619fdbcb43cd74cd1aa033a90960955ecfe57e2e41da5e83444af767a",
+          "bytes": 1422872
+        },
+        {
+          "path": "books/cbeta-t02n0125/meta.json",
+          "sha256": "c25538264d5052ee66f57ed07313a3cf6beeb2fad957e5dce32c150356d4d1e7",
+          "bytes": 3429
+        },
+        {
+          "path": "notices/2e3aed7eba1b02f2eee662acd31a7e915c63148f38277995df8f5adb450af147.txt",
+          "sha256": "2e3aed7eba1b02f2eee662acd31a7e915c63148f38277995df8f5adb450af147",
+          "bytes": 40153
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "s/95.html",
+          "sha256": "6c4fb366aacbb987544afd1f33dd963cb2c7a21c633df4c297badf495b3dbb6c",
+          "bytes": 59517
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t04n0210",
+      "title": "法句經",
+      "edition": "CBETA《大正新脩大藏經》 T04n0210",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T04n0210",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T04/T04n0210.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T04/T04n0210.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "not-applicable",
+          "detail": "未另附注文。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t04n0210/content.json",
+          "sha256": "726910ce9124b8fceaa2ec191ad405112fa47d4155cf80bc035feaa958616039",
+          "bytes": 118569
+        },
+        {
+          "path": "books/cbeta-t04n0210/edition.epub",
+          "sha256": "248bbbccc198c8ea6053c6e703c3a49e84d9fc2828fea3f198f7c3ffa3628f20",
+          "bytes": 38531
+        },
+        {
+          "path": "books/cbeta-t04n0210/edition.txt",
+          "sha256": "9598b68ead525f6d4621efe962649bdaeaa341dac432a172a084a339f2bc1a63",
+          "bytes": 78053
+        },
+        {
+          "path": "books/cbeta-t04n0210/meta.json",
+          "sha256": "5517c119ff97e586913a877c9594ef569440767645d17a93b8059579877f8486",
+          "bytes": 3227
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "notices/ab87968887a27e6a66de6d0ca11a963437a18b08b0dab705b00f32da613de085.txt",
+          "sha256": "ab87968887a27e6a66de6d0ca11a963437a18b08b0dab705b00f32da613de085",
+          "bytes": 9976
+        },
+        {
+          "path": "s/96.html",
+          "sha256": "ea4e153d1190fd89d7ec43e53d392e5869d8335f01d8f581628f27e1ca522cea",
+          "bytes": 18226
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t12n0374",
+      "title": "大般涅槃經",
+      "edition": "CBETA《大正新脩大藏經》 T12n0374",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T12n0374",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T12/T12n0374.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T12/T12n0374.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t12n0374/content.json",
+          "sha256": "17155542efd4793933d9d7b4e60d69fd399a998a71ec52e17d0ad9147c0600a2",
+          "bytes": 1345977
+        },
+        {
+          "path": "books/cbeta-t12n0374/edition.epub",
+          "sha256": "af3663094fe8afbc27777176b0f4ab8171be7d7198c6fb07a5617fd74c09b777",
+          "bytes": 480761
+        },
+        {
+          "path": "books/cbeta-t12n0374/edition.txt",
+          "sha256": "f1ef068a1a9ed4dc1f9d3cb8f64ed2f1708f3fa3ee8942dc069a383a3ce065a1",
+          "bytes": 1261970
+        },
+        {
+          "path": "books/cbeta-t12n0374/meta.json",
+          "sha256": "d651da18dbe825008beb094d86809a8c7451ad7d76b60dd2e1873570229df519",
+          "bytes": 3402
+        },
+        {
+          "path": "notices/75a19297c3582cf44ea8ae5918c79889b41d6c332d3e17360a6b69407cd7cb3a.txt",
+          "sha256": "75a19297c3582cf44ea8ae5918c79889b41d6c332d3e17360a6b69407cd7cb3a",
+          "bytes": 39628
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "s/97.html",
+          "sha256": "b1c2174d6376382c6f4da98f2f9c5736e2fef3a8de19d7b83098488fd9fd8935",
+          "bytes": 58903
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t17n0779",
+      "title": "佛說八大人覺經",
+      "edition": "CBETA《大正新脩大藏經》 T17n0779",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T17n0779",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T17/T17n0779.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T17/T17n0779.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "not-applicable",
+          "detail": "未另附注文。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t17n0779/content.json",
+          "sha256": "36a6e558a09ef8ce58775723665a28a67d8c67283f225ef3740a16cf02dd0884",
+          "bytes": 2214
+        },
+        {
+          "path": "books/cbeta-t17n0779/edition.epub",
+          "sha256": "afa40a634c6cb34b3a96e604d49219d916629f0cf843da33369a03aa58e2ff67",
+          "bytes": 7094
+        },
+        {
+          "path": "books/cbeta-t17n0779/edition.txt",
+          "sha256": "b27275fec88312fc85a5489a78aedcce7868e95ad78017314dec169d5f1b5885",
+          "bytes": 9440
+        },
+        {
+          "path": "books/cbeta-t17n0779/meta.json",
+          "sha256": "eec5b3ce4b48fdb519cfe799598beb59b66c7a334a058b044e6c3c1785afcbd6",
+          "bytes": 3195
+        },
+        {
+          "path": "notices/6d3b54898b1c1bacc3d285e796845868a68b65eb5ead4a384d09753472a73169.txt",
+          "sha256": "6d3b54898b1c1bacc3d285e796845868a68b65eb5ead4a384d09753472a73169",
+          "bytes": 3505
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "s/98.html",
+          "sha256": "a1cfd80e54602cdb94726aecf5c0c37f4c2e02c93633d00bec5c984947c7d783",
+          "bytes": 9305
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t17n0780",
+      "title": "佛說十力經",
+      "edition": "CBETA《大正新脩大藏經》 T17n0780",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T17n0780",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T17/T17n0780.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T17/T17n0780.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t17n0780/content.json",
+          "sha256": "1badceb701b00512f9a1ce737a578f031d77f455baab3d085189a01536cd15be",
+          "bytes": 18518
+        },
+        {
+          "path": "books/cbeta-t17n0780/edition.epub",
+          "sha256": "2a83de27380e82d3282a76e58e653d955d51b44587c8ab0b2bc0844d1ddf0f2f",
+          "bytes": 13423
+        },
+        {
+          "path": "books/cbeta-t17n0780/edition.txt",
+          "sha256": "02814a754a445841dfa793093eae764b858c49005e0924e39d4244c4ff89968d",
+          "bytes": 24931
+        },
+        {
+          "path": "books/cbeta-t17n0780/meta.json",
+          "sha256": "a2be4e4d1363aee1b498155eb54f8b8d07ea601679e72aefb59981582c6d6cb5",
+          "bytes": 3405
+        },
+        {
+          "path": "notices/1d192f32ff04f7820d7f4efd8a814de6d6b21b4b766fe906fe7d106962fb0f7d.txt",
+          "sha256": "1d192f32ff04f7820d7f4efd8a814de6d6b21b4b766fe906fe7d106962fb0f7d",
+          "bytes": 5150
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "s/99.html",
+          "sha256": "74cd14bfc927ca4fcccb4f96145820a87167df9056755bd76df3db87f322a33d",
+          "bytes": 11658
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t25n1509",
+      "title": "大智度論",
+      "edition": "CBETA《大正新脩大藏經》 T25n1509",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T25n1509",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T25/T25n1509.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T25/T25n1509.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t25n1509/content.json",
+          "sha256": "e4f545d8293cf1d0e4237371af7745eefac21fe251d1b8fc38404940972aa43a",
+          "bytes": 4559219
+        },
+        {
+          "path": "books/cbeta-t25n1509/edition.epub",
+          "sha256": "0e39a18a9862bc0d4b02ca6aafb60bb3be7d014d1658b5b5f5a5c732ddd0a91a",
+          "bytes": 1304689
+        },
+        {
+          "path": "books/cbeta-t25n1509/edition.txt",
+          "sha256": "28ef18ee8f7360e61d534c92ed4f438ff33a39476fda51ff5dd20fb8ddf48098",
+          "bytes": 3611398
+        },
+        {
+          "path": "books/cbeta-t25n1509/meta.json",
+          "sha256": "adad4ac4705829d5c2efc2d80c520178ea9ebff6ed5e300dfa1c59d72a9bdcca",
+          "bytes": 3506
+        },
+        {
+          "path": "notices/47a7c7d4c237c3caec9fd329392ff0a664769e9fc482a7f4eb3f0f9d5052bd16.txt",
+          "sha256": "47a7c7d4c237c3caec9fd329392ff0a664769e9fc482a7f4eb3f0f9d5052bd16",
+          "bytes": 75579
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "s/100.html",
+          "sha256": "4d754d69e584091a0ba344b1d184ce35fab29453deed87af05fef095d025e73b",
+          "bytes": 107890
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t32n1662",
+      "title": "菩提行經",
+      "edition": "CBETA《大正新脩大藏經》 T32n1662",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T32n1662",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T32/T32n1662.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T32/T32n1662.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "not-applicable",
+          "detail": "未另附注文。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t32n1662/content.json",
+          "sha256": "f0d1e2a251fee36a4bf7659afd818140fb5b788e8c99cc1d816f7675cd9a418b",
+          "bytes": 128995
+        },
+        {
+          "path": "books/cbeta-t32n1662/edition.epub",
+          "sha256": "372427735c74d03dd8a40feb425fcdf53fb4fafc85c6316a0cc138cb4a5eed8e",
+          "bytes": 38360
+        },
+        {
+          "path": "books/cbeta-t32n1662/edition.txt",
+          "sha256": "43277a887adb5221a6bcb5f3d9c0a1e49debc50b2babdd2c2257300d35613d6d",
+          "bytes": 72807
+        },
+        {
+          "path": "books/cbeta-t32n1662/meta.json",
+          "sha256": "f84ea10e28fb9f542ce60d32fef2612c5e6aa5219cb8664987065a56fb947e64",
+          "bytes": 3255
+        },
+        {
+          "path": "notices/3772ad9b1851d40d088c2233ac5b58e539eea7407dd740f3486f43881bd2297d.txt",
+          "sha256": "3772ad9b1851d40d088c2233ac5b58e539eea7407dd740f3486f43881bd2297d",
+          "bytes": 4314
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "s/101.html",
+          "sha256": "4edf553eae1fe4bd496735acbdc08bb50c6498b48adca5b930c49cb358c83ad4",
+          "bytes": 10434
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t32n1668",
+      "title": "釋摩訶衍論",
+      "edition": "CBETA《大正新脩大藏經》 T32n1668",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T32n1668",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T32/T32n1668.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T32/T32n1668.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t32n1668/content.json",
+          "sha256": "1d7e2f146ae8fbb838003cee031a82d601003a4dcf1f83cd77ac374d775cf157",
+          "bytes": 388918
+        },
+        {
+          "path": "books/cbeta-t32n1668/edition.epub",
+          "sha256": "2295b5e0259892117d1060197140be50cdcb25442c4ae12cacbfb0124b8ac9e4",
+          "bytes": 134342
+        },
+        {
+          "path": "books/cbeta-t32n1668/edition.txt",
+          "sha256": "6fa28c6756e2b1ac4b1c092c00702532994cf0036f06196d8f34afb15bd1faba",
+          "bytes": 390032
+        },
+        {
+          "path": "books/cbeta-t32n1668/meta.json",
+          "sha256": "f560174fdfed77ddba5704faf7c68fc5d787c318f830c622e79b4662115d5f00",
+          "bytes": 3487
+        },
+        {
+          "path": "notices/2b59d3b0680e34e2d0f22e3308ec5db77e89a206a7d85b86b4ae89686da14157.txt",
+          "sha256": "2b59d3b0680e34e2d0f22e3308ec5db77e89a206a7d85b86b4ae89686da14157",
+          "bytes": 31442
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "s/102.html",
+          "sha256": "9fc3a0f0cfffb4290a67e92aec3ea86bee141ec77518a3786baf4529c3d919f1",
+          "bytes": 47707
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t32n1670a",
+      "title": "那先比丘經",
+      "edition": "CBETA《大正新脩大藏經》 T32n1670A",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T32n1670A",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T32/T32n1670A.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T32/T32n1670A.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "not-applicable",
+          "detail": "未另附注文。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t32n1670a/content.json",
+          "sha256": "d3abdc69811e9e3fcb205e2d7ba596ee71608f36f78c3229952f4c64a39c0239",
+          "bytes": 55741
+        },
+        {
+          "path": "books/cbeta-t32n1670a/edition.epub",
+          "sha256": "acef96f1de6ae90bcd36a0b11972672549d80966b0b23238e93f3af1548a05c9",
+          "bytes": 25817
+        },
+        {
+          "path": "books/cbeta-t32n1670a/edition.txt",
+          "sha256": "7afbea653adb7a1afc65c9490da064001151982b0e0ffd071d8e3f3080b8a877",
+          "bytes": 64015
+        },
+        {
+          "path": "books/cbeta-t32n1670a/meta.json",
+          "sha256": "ffa17c84669105229dfa8ef90ec281191e540028538ed8f5a7709f4a2aada17f",
+          "bytes": 3202
+        },
+        {
+          "path": "notices/29686336c1b4afc4988f1c4d32eb61eacf8a53ea8f6c1ac2a3469f53370f7901.txt",
+          "sha256": "29686336c1b4afc4988f1c4d32eb61eacf8a53ea8f6c1ac2a3469f53370f7901",
+          "bytes": 6879
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "s/103.html",
+          "sha256": "ba1c81c48f287ac1f4fb1ee887c5476ec108d33fb511cf41fcef6cfda19ce9ab",
+          "bytes": 13984
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t45n1852",
+      "title": "三論玄義",
+      "edition": "CBETA《大正新脩大藏經》 T45n1852",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T45n1852",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T45/T45n1852.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T45/T45n1852.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t45n1852/content.json",
+          "sha256": "069f062dd9a3c10026ac31a92fe6dd01daa86665dc8047638a64f27366a90de5",
+          "bytes": 71982
+        },
+        {
+          "path": "books/cbeta-t45n1852/edition.epub",
+          "sha256": "a20ad7a2e97450f3b407363154eca7d8d02724dfa141a0edb3024e61876157be",
+          "bytes": 35330
+        },
+        {
+          "path": "books/cbeta-t45n1852/edition.txt",
+          "sha256": "3dd313ec729d77020ea75eae5f8aeb15bf4740f9852196a3c7042f09e3f2a2d3",
+          "bytes": 77533
+        },
+        {
+          "path": "books/cbeta-t45n1852/meta.json",
+          "sha256": "f4b69f19f60257f3a0e1364aa2b4ea7fdd94df8a6d405b5429f1011c2428ae09",
+          "bytes": 3180
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "notices/e372e66d04cb1466ca81343937f49057598c97df1fd2739108e3f36d6c41028d.txt",
+          "sha256": "e372e66d04cb1466ca81343937f49057598c97df1fd2739108e3f36d6c41028d",
+          "bytes": 2985
+        },
+        {
+          "path": "s/104.html",
+          "sha256": "bd61cfc0b946a5d5b96136e52bcff43f4c218e0ca6dd95979a1ef004692294ca",
+          "bytes": 8649
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t45n1858",
+      "title": "肇論",
+      "edition": "CBETA《大正新脩大藏經》 T45n1858",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T45n1858",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T45/T45n1858.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T45/T45n1858.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t45n1858/content.json",
+          "sha256": "3387d4215e3d0e54b883234cb746b56fa951a923ec8de27046a7d1e406da3568",
+          "bytes": 62354
+        },
+        {
+          "path": "books/cbeta-t45n1858/edition.epub",
+          "sha256": "9c06516607e3faa487199350c1875c9aad7eb0cb26cf2f7a261ceb101b2efd42",
+          "bytes": 31587
+        },
+        {
+          "path": "books/cbeta-t45n1858/edition.txt",
+          "sha256": "760e77e8957f8680d2ab0b516186bcb764c98918f8384fa73008e5a942eef5f8",
+          "bytes": 66762
+        },
+        {
+          "path": "books/cbeta-t45n1858/meta.json",
+          "sha256": "1ee502d8501ca69bf93c7c12474759ccbc9260c7442ba8de38274f5f66b0d7ff",
+          "bytes": 3374
+        },
+        {
+          "path": "notices/63738eadd81493242d192d786ae3c30e483be3d9e4f67185b8acbbe8b54d59a7.txt",
+          "sha256": "63738eadd81493242d192d786ae3c30e483be3d9e4f67185b8acbbe8b54d59a7",
+          "bytes": 4021
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "s/105.html",
+          "sha256": "11d62c73931a41729f6c1c2a8e6b557080a810ef51798b17344f80b1d11e6798",
+          "bytes": 10185
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t46n1911",
+      "title": "摩訶止觀",
+      "edition": "CBETA《大正新脩大藏經》 T46n1911",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T46n1911",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T46/T46n1911.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T46/T46n1911.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t46n1911/content.json",
+          "sha256": "c1ae873248c16ca88b993c1c6654dc6a2331e5cae4aa9f122fbc8f72e6f71a4f",
+          "bytes": 824938
+        },
+        {
+          "path": "books/cbeta-t46n1911/edition.epub",
+          "sha256": "dd5f31d80bc936c64856cc41be464e6490ca13504b1e18c290049f9d8d755efb",
+          "bytes": 323256
+        },
+        {
+          "path": "books/cbeta-t46n1911/edition.txt",
+          "sha256": "935a94f29509867bb6f5d400789c9a7a40a17aea3a45acdbe59cec64d54d8cdf",
+          "bytes": 750366
+        },
+        {
+          "path": "books/cbeta-t46n1911/meta.json",
+          "sha256": "66413e9305cbd4aa745ff31d56a1ed6e5fc99b69091bd8d79346c0fb6dbab55b",
+          "bytes": 3385
+        },
+        {
+          "path": "notices/4362dcd4475730673089bc8f262cea727668900288688bc5a29d459b9628b988.txt",
+          "sha256": "4362dcd4475730673089bc8f262cea727668900288688bc5a29d459b9628b988",
+          "bytes": 17187
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "s/106.html",
+          "sha256": "2ef7d9a3584a0c9033a5a1b563192393af427f5ce5412b5f170588f3a73eed28",
+          "bytes": 28222
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t46n1915",
+      "title": "修習止觀坐禪法要",
+      "edition": "CBETA《大正新脩大藏經》 T46n1915",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T46n1915",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T46/T46n1915.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T46/T46n1915.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t46n1915/content.json",
+          "sha256": "ff99ff0ab9ab45c7c266e3c8ce02ec48937efab5cfdca5d4706296dd5e9efebb",
+          "bytes": 76792
+        },
+        {
+          "path": "books/cbeta-t46n1915/edition.epub",
+          "sha256": "24dc882e7004e769e5754a01c0a143f1c5c05f866cc437ef11e7c11d8a545a0f",
+          "bytes": 35702
+        },
+        {
+          "path": "books/cbeta-t46n1915/edition.txt",
+          "sha256": "e10b6d6de789db2a8e9eed25e72e14c2a9cbc67ec96b803c75f8d646d9c93b43",
+          "bytes": 75555
+        },
+        {
+          "path": "books/cbeta-t46n1915/meta.json",
+          "sha256": "0137b54e6d18ed9622f902c8b5550850bd3890704fbf1fb16c4ed8c41200adbb",
+          "bytes": 3396
+        },
+        {
+          "path": "notices/8bf37fc133753295229dbd7776ccf8f22c9e0984536ce91e8c1c1025957d95fb.txt",
+          "sha256": "8bf37fc133753295229dbd7776ccf8f22c9e0984536ce91e8c1c1025957d95fb",
+          "bytes": 4650
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "s/107.html",
+          "sha256": "7da0105c799237eb9b5a96552a1a9cee18a3c4fb2bc1fef7b3dcaf18669acf6e",
+          "bytes": 10954
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t46n1916",
+      "title": "釋禪波羅蜜次第法門",
+      "edition": "CBETA《大正新脩大藏經》 T46n1916",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T46n1916",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T46/T46n1916.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T46/T46n1916.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t46n1916/content.json",
+          "sha256": "9b856b369b0da524648ccef933ccac2037d45fd69c41b9bd47bd78d0a7be48df",
+          "bytes": 450023
+        },
+        {
+          "path": "books/cbeta-t46n1916/edition.epub",
+          "sha256": "e1f5d2357e058aad9a4e1ef13d6795d7d747dd4d937b648c5545f52db4cae26f",
+          "bytes": 165998
+        },
+        {
+          "path": "books/cbeta-t46n1916/edition.txt",
+          "sha256": "415586763c9a08335298ad46b3f6ac996872724005d778098a0a01255b8b1335",
+          "bytes": 399022
+        },
+        {
+          "path": "books/cbeta-t46n1916/meta.json",
+          "sha256": "c22432a8a5b376663967b77baf7d70e1b53bf0062967972e0342c5a8a532f38d",
+          "bytes": 3394
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "notices/b57ae655fdbbcf8eb9df2cc5d97c060c25ec6417970a69c04b0197a5a69e06d9.txt",
+          "sha256": "b57ae655fdbbcf8eb9df2cc5d97c060c25ec6417970a69c04b0197a5a69e06d9",
+          "bytes": 7758
+        },
+        {
+          "path": "s/108.html",
+          "sha256": "0de28de89dc1472c667193a2f32557c7a5586f4b7c767d24767d954ed008673c",
+          "bytes": 15357
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t48n2003",
+      "title": "佛果圜悟禪師碧巖錄",
+      "edition": "CBETA《大正新脩大藏經》 T48n2003",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T48n2003",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T48/T48n2003.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T48/T48n2003.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t48n2003/content.json",
+          "sha256": "22faa606981282522e9e192c8081acbeaa11c86878e1947cbdcfb18d70f93d93",
+          "bytes": 592017
+        },
+        {
+          "path": "books/cbeta-t48n2003/edition.epub",
+          "sha256": "04930db09e8bb39ff83830518da0ec69a948f5353d35076fe3964f1119342391",
+          "bytes": 220902
+        },
+        {
+          "path": "books/cbeta-t48n2003/edition.txt",
+          "sha256": "fba4d0777ff99076fb855df1c8a377a8a4ae004f581aed662650e1e0275ccd3b",
+          "bytes": 501363
+        },
+        {
+          "path": "books/cbeta-t48n2003/meta.json",
+          "sha256": "9d59604d718bd283a609251ca78f0ebc46325fa758d063cc080868b7c6366f00",
+          "bytes": 3445
+        },
+        {
+          "path": "notices/676d5e7c77dcc7a1a96d7cfa5dfd4dfbd2e30e50f0a5a66adfb7dfd456624486.txt",
+          "sha256": "676d5e7c77dcc7a1a96d7cfa5dfd4dfbd2e30e50f0a5a66adfb7dfd456624486",
+          "bytes": 18399
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "s/109.html",
+          "sha256": "a370b0e0bbaef5fdf11942cd93a9c8dd08202329f76e464b5089d121d5c4d9fb",
+          "bytes": 29866
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t48n2004",
+      "title": "萬松老人評唱天童覺和尚頌古從容庵錄",
+      "edition": "CBETA《大正新脩大藏經》 T48n2004",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T48n2004",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T48/T48n2004.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T48/T48n2004.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t48n2004/content.json",
+          "sha256": "3ef4763f1bb2fcf361b669b0271cb63fb994c9f9b8f66c19ce0add6a8102f02d",
+          "bytes": 485847
+        },
+        {
+          "path": "books/cbeta-t48n2004/edition.epub",
+          "sha256": "6404441a1d6930a7578bd0edb4614d6182f04da34b4877733f3c43a493c1ca3e",
+          "bytes": 182052
+        },
+        {
+          "path": "books/cbeta-t48n2004/edition.txt",
+          "sha256": "46ab11f0b7b484ba6c33f54bda133c1dd3e51e4e58fa004603d86c047f39f421",
+          "bytes": 386663
+        },
+        {
+          "path": "books/cbeta-t48n2004/meta.json",
+          "sha256": "313bb6e627d49c759a7aaedd24376ade96edd528168d8aef7fbb7e61df1f3f61",
+          "bytes": 3527
+        },
+        {
+          "path": "notices/17f584f9c9304389dbdf02cf3b561147e0694119ef83d1d35fa9cbc6a46105ee.txt",
+          "sha256": "17f584f9c9304389dbdf02cf3b561147e0694119ef83d1d35fa9cbc6a46105ee",
+          "bytes": 27277
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "s/110.html",
+          "sha256": "422c9c1abc61a65fe4f69579ff283e42a94ef7daf7166059ac38861f002308ce",
+          "bytes": 41974
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t48n2011",
+      "title": "最上乘論",
+      "edition": "CBETA《大正新脩大藏經》 T48n2011",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T48n2011",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T48/T48n2011.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T48/T48n2011.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t48n2011/content.json",
+          "sha256": "f91388c867a97f8f1acc52dbc0b14fead65074cf00ff4f7ec6da013ef9704a72",
+          "bytes": 12492
+        },
+        {
+          "path": "books/cbeta-t48n2011/edition.epub",
+          "sha256": "361b42d4ac4f169365bfe3642cd6f3f71b4f7a576a788e5e133e6c1c1924532f",
+          "bytes": 11368
+        },
+        {
+          "path": "books/cbeta-t48n2011/edition.txt",
+          "sha256": "9593493366b700948d12120e9375e6514adaf3c41fe961e0207055a27fd3c540",
+          "bytes": 18737
+        },
+        {
+          "path": "books/cbeta-t48n2011/meta.json",
+          "sha256": "46a788c38cd4cd85ca3427972d7068c4d66af4b83df6a07530d3f07cc97a8cb7",
+          "bytes": 3179
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "notices/e34c2d58f5e918871b382ba789aea30958459e368c16b268b435a9bb89de40a3.txt",
+          "sha256": "e34c2d58f5e918871b382ba789aea30958459e368c16b268b435a9bb89de40a3",
+          "bytes": 3025
+        },
+        {
+          "path": "s/111.html",
+          "sha256": "b869be975bd98723ea004ca9a50a7842bcadf57f9b0ee8d89ec826c36dd97436",
+          "bytes": 8713
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t48n2013",
+      "title": "禪宗永嘉集",
+      "edition": "CBETA《大正新脩大藏經》 T48n2013",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T48n2013",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T48/T48n2013.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T48/T48n2013.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t48n2013/content.json",
+          "sha256": "1ec3f81b5960a8ea3ee8f45cf01a1eb07955be558e68b3715bc7dd790f262366",
+          "bytes": 43464
+        },
+        {
+          "path": "books/cbeta-t48n2013/edition.epub",
+          "sha256": "7fc5d27bf74c49e111b033b3a419b8f5f55abf3e544e3d04de3e6ea6fc6bb6f1",
+          "bytes": 25845
+        },
+        {
+          "path": "books/cbeta-t48n2013/edition.txt",
+          "sha256": "1eac8aeea553c97afda5ed3e4f6fb6904f6f892f98ca3c596d46e1e26ed772e1",
+          "bytes": 50797
+        },
+        {
+          "path": "books/cbeta-t48n2013/meta.json",
+          "sha256": "926f7aff3eba1c0c017f55a035f8ab4ade5b1996e70d0e862defc6036ab38c22",
+          "bytes": 3189
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "notices/d7e153343c55e7bf4f12a0fdcfb5e93a20e140d6e40a0a8cc0f2df2c620617e7.txt",
+          "sha256": "d7e153343c55e7bf4f12a0fdcfb5e93a20e140d6e40a0a8cc0f2df2c620617e7",
+          "bytes": 4725
+        },
+        {
+          "path": "s/112.html",
+          "sha256": "66746550102e2dabbf866cf34959610b97af38620f3c74c59bd0ce3e441f31c3",
+          "bytes": 11045
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t50n2059",
+      "title": "高僧傳",
+      "edition": "CBETA《大正新脩大藏經》 T50n2059",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T50n2059",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T50/T50n2059.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T50/T50n2059.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t50n2059/content.json",
+          "sha256": "48a31d9e4a248e38742618a8eb2548abf9ccd5e4c012c32e3f4c4853fc9bfb44",
+          "bytes": 563151
+        },
+        {
+          "path": "books/cbeta-t50n2059/edition.epub",
+          "sha256": "b3974f4cbdb8ab2118d99b0603b266d723285385f6e803a1c5dfe8195d56dc26",
+          "bytes": 274369
+        },
+        {
+          "path": "books/cbeta-t50n2059/edition.txt",
+          "sha256": "ba500a77de73b5000c63582d3e8e911b837c4075f78fc63cc48d852dda5c6d8b",
+          "bytes": 528647
+        },
+        {
+          "path": "books/cbeta-t50n2059/meta.json",
+          "sha256": "8d08a665e3e126664e8a3b10b59183d969b8d8ca890a2d39d40138d595fe4cea",
+          "bytes": 3379
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "notices/d5447ed8d60d35abebfc0dd667a8c723bfe17c557de4480df19d6692c41e0dcb.txt",
+          "sha256": "d5447ed8d60d35abebfc0dd667a8c723bfe17c557de4480df19d6692c41e0dcb",
+          "bytes": 32427
+        },
+        {
+          "path": "s/113.html",
+          "sha256": "8aa34365c91ff01f65b182e48d268ec3b925f2eb17e1859824decd65ce42e692",
+          "bytes": 48924
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t50n2060",
+      "title": "續高僧傳",
+      "edition": "CBETA《大正新脩大藏經》 T50n2060",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T50n2060",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T50/T50n2060.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T50/T50n2060.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t50n2060/content.json",
+          "sha256": "099efed01f02a15e4a574bc4b44547efce3e5a71c5e2188cc2ab3388a4bb4d34",
+          "bytes": 1375702
+        },
+        {
+          "path": "books/cbeta-t50n2060/edition.epub",
+          "sha256": "787f7c4c0748a060fa71ed06b5ff210a732d7085ab07a36828692ce37b73f3d9",
+          "bytes": 760716
+        },
+        {
+          "path": "books/cbeta-t50n2060/edition.txt",
+          "sha256": "2a9ad9e2ae0e1e4ad4abb4deb5e9c9f8ed16ca3db09cf145270e06e8dc9e0101",
+          "bytes": 1404356
+        },
+        {
+          "path": "books/cbeta-t50n2060/meta.json",
+          "sha256": "0fc8c9d28e70da457d43007d106e5026369ee9591dcbfd9a108b8932f0937a6f",
+          "bytes": 3379
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "notices/f83fc26568751cee161cbc46c9d5a78fdeb9e48c9f061799b5f1872fcddd29f1.txt",
+          "sha256": "f83fc26568751cee161cbc46c9d5a78fdeb9e48c9f061799b5f1872fcddd29f1",
+          "bytes": 80485
+        },
+        {
+          "path": "s/114.html",
+          "sha256": "a2e23aafb86d66cc1edc4d68cf1c2eeb40f5cdf151e8c4d1c52d7df92eecf1d0",
+          "bytes": 114550
+        }
+      ]
+    },
+    {
+      "id": "cbeta-t51n2087",
+      "title": "大唐西域記",
+      "edition": "CBETA《大正新脩大藏經》 T51n2087",
+      "licence": "CC BY-NC-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+      "sources": [
+        {
+          "kind": "original",
+          "status": "approved",
+          "detail": "CBETA《大正新脩大藏經》 T51n2087",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T51/T51n2087.xml"
+        },
+        {
+          "kind": "transcription",
+          "status": "approved",
+          "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+          "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T51/T51n2087.xml"
+        },
+        {
+          "kind": "annotation",
+          "status": "approved",
+          "detail": "随原件录入的注文或字形说明。"
+        },
+        {
+          "kind": "translation",
+          "status": "not-applicable",
+          "detail": "未附现代译文。"
+        },
+        {
+          "kind": "facsimile",
+          "status": "not-applicable",
+          "detail": "读本中未附影印。"
+        }
+      ],
+      "files": [
+        {
+          "path": "books/cbeta-t51n2087/content.json",
+          "sha256": "24178c74c0033a78c3006d5f2298602d8649833e640ee05d1f604ed765107c7d",
+          "bytes": 454650
+        },
+        {
+          "path": "books/cbeta-t51n2087/edition.epub",
+          "sha256": "685e47a5cb75d5a65da72f16a2f9466e04c6bffa852981292daa39e4ea3e0c27",
+          "bytes": 203590
+        },
+        {
+          "path": "books/cbeta-t51n2087/edition.txt",
+          "sha256": "42fed8ddbec1ae91cbab45afde264e785d262625d2e07351f175dfdcdcdb031b",
+          "bytes": 430353
+        },
+        {
+          "path": "books/cbeta-t51n2087/meta.json",
+          "sha256": "bc0c48e27507435b9ff544b3e4193e8dc29bcd9616a72e4e67ad1a382f3636e8",
+          "bytes": 3421
+        },
+        {
+          "path": "notices/96c40bd68f89eae801795612ac156d473184e0a7bdf32d6b6a64b4865b9906ab.txt",
+          "sha256": "96c40bd68f89eae801795612ac156d473184e0a7bdf32d6b6a64b4865b9906ab",
+          "bytes": 33375
+        },
+        {
+          "path": "notices/CBETA-usage.txt",
+          "sha256": "30051f1d6fef4492a25eec4212c50603416eacad7954a9589ad266be7aedffea",
+          "bytes": 2956
+        },
+        {
+          "path": "s/115.html",
+          "sha256": "268af33f11990829143eec2dfd9df72ef55186313065b1f1c102f8d7931a39f0",
+          "bytes": 50332
         }
       ]
     }

@@ -1,0 +1,77 @@
+{
+  "id": "cbeta-t17n0779",
+  "legacyIndex": null,
+  "title": "佛說八大人覺經",
+  "aliases": [],
+  "author": "安世高譯",
+  "dynasty": "後漢",
+  "byline": "後漢 · 安世高譯",
+  "coverAuthor": "後漢 · 安世高譯",
+  "section": "佛",
+  "category": "经集部",
+  "genre": "佛 · 经集部",
+  "layout": "classic",
+  "description": "CBETA《大正新脩大藏經》 T17n0779",
+  "excerpt": "佛說八大人覺經",
+  "edition": "CBETA《大正新脩大藏經》 T17n0779",
+  "verifiedEdition": "CBETA《大正新脩大藏經》 T17n0779",
+  "workId": "work-cbeta-t17n0779",
+  "editionId": "edition-cbeta-t17n0779-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。",
+    "sourceUrl": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T17/T17n0779.xml"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "CBETA《大正新脩大藏經》 T17n0779",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T17/T17n0779.xml"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T17/T17n0779.xml"
+    },
+    {
+      "kind": "annotation",
+      "status": "not-applicable",
+      "detail": "未另附注文。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "sourceNoticeSha256": "6d3b54898b1c1bacc3d285e796845868a68b65eb5ead4a384d09753472a73169",
+  "chapterCount": 1,
+  "characters": 399,
+  "contentSha256": "36a6e558a09ef8ce58775723665a28a67d8c67283f225ef3740a16cf02dd0884",
+  "exports": {
+    "contentSha256": "36a6e558a09ef8ce58775723665a28a67d8c67283f225ef3740a16cf02dd0884",
+    "licence": "CC BY-NC-SA 4.0",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "txtSha256": "b27275fec88312fc85a5489a78aedcce7868e95ad78017314dec169d5f1b5885",
+    "epubSha256": "afa40a634c6cb34b3a96e604d49219d916629f0cf843da33369a03aa58e2ff67"
+  },
+  "creditPage": "s/98.html",
+  "creditSha256": "a1cfd80e54602cdb94726aecf5c0c37f4c2e02c93633d00bec5c984947c7d783"
+}

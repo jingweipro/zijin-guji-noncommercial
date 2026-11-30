@@ -1,0 +1,77 @@
+{
+  "id": "cbeta-t17n0780",
+  "legacyIndex": null,
+  "title": "佛說十力經",
+  "aliases": [],
+  "author": "勿提提犀魚譯",
+  "dynasty": "唐",
+  "byline": "唐 · 勿提提犀魚譯",
+  "coverAuthor": "唐 · 勿提提犀魚譯",
+  "section": "佛",
+  "category": "经集部",
+  "genre": "佛 · 经集部",
+  "layout": "classic",
+  "description": "CBETA《大正新脩大藏經》 T17n0780",
+  "excerpt": "佛說十力經",
+  "edition": "CBETA《大正新脩大藏經》 T17n0780",
+  "verifiedEdition": "CBETA《大正新脩大藏經》 T17n0780",
+  "workId": "work-cbeta-t17n0780",
+  "editionId": "edition-cbeta-t17n0780-01",
+  "contentVersion": "1.0.0",
+  "collationStatus": "B",
+  "rights": {
+    "status": "public-approved",
+    "publicApproved": true
+  },
+  "attribution": {
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+    "sourceUrl": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T17/T17n0780.xml"
+  },
+  "sources": [
+    {
+      "kind": "original",
+      "status": "approved",
+      "detail": "CBETA《大正新脩大藏經》 T17n0780",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T17/T17n0780.xml"
+    },
+    {
+      "kind": "transcription",
+      "status": "approved",
+      "detail": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T17/T17n0780.xml"
+    },
+    {
+      "kind": "annotation",
+      "status": "approved",
+      "detail": "随原件录入的注文或字形说明。"
+    },
+    {
+      "kind": "translation",
+      "status": "not-applicable",
+      "detail": "未附现代译文。"
+    },
+    {
+      "kind": "facsimile",
+      "status": "not-applicable",
+      "detail": "读本中未附影印。"
+    }
+  ],
+  "sourceNoticeSha256": "1d192f32ff04f7820d7f4efd8a814de6d6b21b4b766fe906fe7d106962fb0f7d",
+  "chapterCount": 1,
+  "characters": 4263,
+  "contentSha256": "1badceb701b00512f9a1ce737a578f031d77f455baab3d085189a01536cd15be",
+  "exports": {
+    "contentSha256": "1badceb701b00512f9a1ce737a578f031d77f455baab3d085189a01536cd15be",
+    "licence": "CC BY-NC-SA 4.0",
+    "credit": "底本 © 大藏出版株式會社。電子整理：財團法人佛教電子佛典基金會（CBETA）。",
+    "method": "子衿古籍依 CBETA 大正藏 XML P5 提取卷次、正文和随文原注，保存原始标头与版本。字体私用区外字依该版 charDecl 的字符映射、组字式或悉昙罗马转写显示。",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "txtSha256": "02814a754a445841dfa793093eae764b858c49005e0924e39d4244c4ff89968d",
+    "epubSha256": "2a83de27380e82d3282a76e58e653d955d51b44587c8ab0b2bc0844d1ddf0f2f"
+  },
+  "creditPage": "s/99.html",
+  "creditSha256": "74cd14bfc927ca4fcccb4f96145820a87167df9056755bd76df3db87f322a33d"
+}
